@@ -21,18 +21,22 @@ systemctl status xray
 
 ------------------------------------------------------------------------
 
-## 2. 生成 Reality 密钥
-
+## 2. 生成 Reality 密钥  生成 Short ID
+Reality
 执行：
 
 ``` bash
 xray x25519
 ```
-
+Short ID
+``` bash
+openssl rand -hex 8
+```
 保存：
 
 -   Private key → VPS 配置
 -   Public key → 客户端 v2rayN
+-   shortIds → VPS 配置 & 客户端 v2rayN
 
 ------------------------------------------------------------------------
 
