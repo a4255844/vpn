@@ -51,7 +51,7 @@ xray uuid
 ## 4. 写入 VPS 配置
 
 编辑：
-
+privateKey， shortIds 请自行替换为真实的value
 ``` bash
 nano /usr/local/etc/xray/config.json
 ```
@@ -92,10 +92,10 @@ nano /usr/local/etc/xray/config.json
             "www.cloudflare.com"
           ],
 
-          "privateKey": "PrivateKey",
+          "privateKey": "你的PrivateKey",
 
           "shortIds": [
-            "16位shortId"
+            "你的16位shortId"
           ]
         }
       }
